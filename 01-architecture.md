@@ -1,6 +1,6 @@
-# Architecture (Member One)
+# ARCHITECTURE
 
-**Project:** QueueSmart Babcock (Campus Cafeteria Queue and Order Management System)
+**Project:** (Campus Food Ordering App)
 
 ## 1. Architectural Layer and Step
 
