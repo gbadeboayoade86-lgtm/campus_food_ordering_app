@@ -1,4 +1,4 @@
-# Architecture (Member Two)
+# Architecture
 
 **Project:** Campus Food Ordering App
 
