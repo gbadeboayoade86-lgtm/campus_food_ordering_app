@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Glorious Apartment — Luxury Shortlet in Ipokia, Ogun State</title>
+<meta name="description" content="Glorious Apartment is a luxury 2-bedroom shortlet in Idiroko, Ogun State. Private, secure, fully furnished. ₦100,000 per day. Book directly on WhatsApp or online.">
+
+<!-- Google Fonts: Fraunces (display serif) + Manrope (body/UI sans) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===================== PAGE LOADER ===================== -->
+<div id="page-loader" aria-hidden="true">
+  <div class="loader-mark">Glorious<span>Apartment</span></div>
+</div>
+
+<!-- ===================== NAVIGATION ===================== -->
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="#home" class="brand">Glorious<span>Apartment</span></a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="#home" class="nav-link">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#features" class="nav-link">Amenities</a>
+      <a href="#gallery" class="nav-link">Gallery</a>
+      <a href="#pricing" class="nav-link">Pricing</a>
+      <a href="#booking" class="nav-link">Book</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <a href="#booking" class="btn btn-gold nav-cta">Book Your Stay</a>
+
+    <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="home">
+  <!-- REPLACE: put your best exterior/living-room photo at images/hero.jpg -->
+  <div class="hero-media">
+    <img src="images/hero.jpg" alt="Glorious Apartment luxury living room" class="hero-img" onerror="this.style.display='none'; this.parentElement.classList.add('img-fallback'); this.parentElement.dataset.label='Glorious Apartment — Hero Photo';">
+    <div class="hero-overlay"></div>
+  </div>
+
+  <div class="hero-content">
+    <p class="hero-kicker">Idiroko · Ogun State · Nigeria</p>
+    <h1 class="hero-title">
+      Your perfect luxury stay<br> starts here.
+    </h1>
+    <p class="hero-sub">Experience comfort, privacy and convenience at Glorious Apartment — a fully furnished 2‑bedroom retreat built for rest.</p>
+
+    <div class="hero-price-row">
+      <div class="price-pill">
+        <span class="price-amount">₦100,000</span>
+        <span class="price-unit">/ day</span>
+      </div>
+
+      <div class="hero-actions">
+        <a href="#booking" class="btn btn-gold">Book Your Stay</a>
+        <a href="#about" class="btn btn-outline">Explore Apartment</a>
+      </div>
+    </div>
+
+    <ul class="hero-tags">
+      <li>2 Bedrooms</li>
+      <li>2 Bathrooms</li>
+      <li>24/7 Electricity</li>
+      <li>Free Wi‑Fi</li>
+      <li>Air Conditioning</li>
+      <li>100% Security</li>
+    </ul>
+  </div>
+
+  <a href="#about" class="scroll-cue" aria-label="Scroll to learn more"><span></span></a>
+</section>
+
+<!-- ===================== ABOUT ===================== -->
+<section class="about" id="about">
+  <div class="about-media">
+    <!-- REPLACE with images/about.jpg -->
+    <img src="images/about.jpg" alt="Glorious Apartment master bedroom" onerror="this.style.display='none'; this.parentElement.classList.add('img-fallback'); this.parentElement.dataset.label='Master Bedroom';">
+  </div>
+
+  <div class="about-content">
+    <p class="section-label">About the apartment</p>
+    <h2 class="section-title">A private space, held to a high standard.</h2>
+    <p class="about-text">
+      Glorious Apartment is a fully furnished, two‑bedroom shortlet tucked away on Temidire Street in Ogosa, Idiroko — close enough to the border town's daily life, quiet enough to actually rest in. Every room is cleaned, checked and prepared before you arrive, so the only thing left for you to do is settle in.
+    </p>
+    <p class="about-text">
+      Families use it for weekend visits. Couples use it to get away. Business travellers use it between meetings across the border. Whatever brings you here, the apartment is built around the same promise: your own front door, your own quiet, and a space that feels cared for.
+    </p>
+
+    <ul class="about-points">
+      <li><strong>Privacy</strong> — the whole apartment is yours, no shared rooms.</li>
+      <li><strong>Comfort</strong> — real furniture, real beds, air conditioning throughout.</li>
+      <li><strong>Cleanliness</strong> — prepared and inspected before every stay.</li>
+      <li><strong>Security</strong> — a gated, monitored compound, day and night.</li>
+      <li><strong>Reliability</strong> — 24/7 electricity, running water, free Wi‑Fi.</li>
+      <li><strong>Location</strong> — Ogosa, Idiroko, minutes from the Ipokia road network.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== FEATURES / AMENITIES ===================== -->
+<section class="features" id="features">
+  <div class="section-head">
+    <p class="section-label">What's included</p>
+    <h2 class="section-title">Everything a comfortable stay needs.</h2>
+  </div>
+
+  <div class="feature-list">
+
+    <div class="feature-row">
+      <div class="feature-icon" aria-hidden="true">
+        <svg viewBox="0 0 48 48"><path d="M6 24h36M10 24V16a4 4 0 0 1 4-4h20a4 4 0 0 1 4 4v8M8 24v10M40 24v10M6 40l2-6M42 40l-2-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="feature-copy">
+        <h3>2 Bedrooms</h3>
+        <p>Two private, air‑conditioned bedrooms with proper beds and wardrobe space — enough room for a family or two couples travelling together.</p>
+      </div>
+    </div>
+
+    <div class="feature-row">
+      <div class="feature-icon" aria-hidden="true">
+        <svg viewBox="0 0 48 48"><path d="M8 22h32v6a10 10 0 0 1-10 10H18A10 10 0 0 1 8 28v-6ZM8 22V12a4 4 0 0 1 4-4h4M14 14v4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="feature-copy">
+        <h3>2 Bathrooms</h3>
+        <p>Two clean, modern bathrooms with steady running water, so there's never a wait or a shared queue.</p>
+      </div>
+    </div>
+
+    <div class="feature-row">
+      <div class="feature-icon" aria-hidden="true">
+        <svg viewBox="0 0 48 48"><rect x="7" y="16" width="34" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 30h34M14 34v4M34 34v4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </div>
+      <div class="feature-copy">
+        <h3>Spacious Living Room</h3>
+        <p>A relaxed lounge area with comfortable seating — a place to unwind, watch TV or simply enjoy the quiet.</p>
+      </div>
+    </div>
+
+    <div class="feature-row">
+      <div class="feature-icon" aria-hidden="true">
+        <svg viewBox="0 0 48 48"><path d="M10 18h28M12 18v18a2 2 0 0 0 2 2h20a2 2 0 0 0 2-2V18M18 18v-4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="feature-copy">
+        <h3>Fully Equipped Kitchen</h3>
+        <p>A clean kitchen with cooking equipment on hand, ready for guests who prefer home‑cooked meals during their stay.</p>
+      </div>
+    </div>
+
+    <div class="feature-row">
+      <div class="feature-icon" aria-hidden="true">
+        <svg viewBox="0 0 48 48"><ellipse cx="24" cy="24" rx="14" ry="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M14 24v6M34 24v6M14 30h20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </div>
+      <div class="feature-copy">
+        <h3>Dining Area</h3>
+        <p>A dedicated space to sit down and eat together, separate from the lounge — ideal for families and small groups.</p>
+      </div>
+    </div>
+
+    <div class="feature-row">
+      <div class="feature-icon" aria-hidden="true">
+        <svg viewBox="0 0 48 48"><rect x="8" y="12" width="32" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 32v6M32 32v6M12 38h24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </div>
+      <div class="feature-copy">
+        <h3>Air Conditioning</h3>
+        <p>Every bedroom and the living room stay cool, whatever the weather outside is doing.</p>
+      </div>
+    </div>
+
+    <div class="feature-row">
+      <div class="feature-icon" aria-hidden="true">
+        <svg viewBox="0 0 48 48"><path d="M24 6v6M12 12l4 4M6 24h6M12 36l4-4M24 42v-6M36 36l-4-4M42 24h-6M36 12l-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="24" cy="24" r="7" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+      </div>
+      <div class="feature-copy">
+        <h3>24/7 Electricity</h3>
+        <p>Reliable power around the clock — no generator noise, no waiting for light to return.</p>
+      </div>
+    </div>
+
+    <div class="feature-row">
+      <div class="feature-icon" aria-hidden="true">
+        <svg viewBox="0 0 48 48"><path d="M24 36a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z" fill="currentColor"/><path d="M16 26a11 11 0 0 1 16 0M9 19a21 21 0 0 1 30 0" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </div>
+      <div class="feature-copy">
+        <h3>Free Wi‑Fi</h3>
+        <p>Fast, complimentary internet throughout the apartment for work, streaming or staying in touch.</p>
+      </div>
+    </div>
+
+    <div class="feature-row">
+      <div class="feature-icon" aria-hidden="true">
+        <svg viewBox="0 0 48 48"><path d="M24 6c6 4 10 5 14 5v13c0 10-6 16-14 18-8-2-14-8-14-18V11c4 0 8-1 14-5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M18 24l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="feature-copy">
+        <h3>Running Water</h3>
+        <p>Constant, clean running water for showers, cooking and everyday use — no storage tanks to plan around.</p>
+      </div>
+    </div>
+
+    <div class="feature-row">
+      <div class="feature-icon" aria-hidden="true">
+        <svg viewBox="0 0 48 48"><path d="M24 6c6 4 10 5 14 5v13c0 10-6 16-14 18-8-2-14-8-14-18V11c4 0 8-1 14-5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+      </div>
+      <div class="feature-copy">
+        <h3>100% Security</h3>
+        <p>A gated compound with round‑the‑clock monitoring, so you can rest without a second thought.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===================== GALLERY ===================== -->
+<section class="gallery" id="gallery">
+  <div class="section-head">
+    <p class="section-label">Take a look inside</p>
+    <h2 class="section-title">Every room, ready for you.</h2>
+  </div>
+
+  <!--
+    REPLACE INSTRUCTIONS:
+    Drop your real photos into the /images folder using these exact file names
+    and they will appear automatically — no code changes needed:
+    living-room.jpg · master-bedroom.jpg · second-bedroom.jpg · kitchen.jpg
+    dining-area.jpg · bathroom-1.jpg · bathroom-2.jpg · exterior.jpg
+  -->
+  <div class="gallery-grid" id="galleryGrid">
+    <button class="gallery-item span-2" data-caption="Living Room">
+      <img src="images/living-room.jpg" alt="Glorious Apartment living room" loading="lazy" onerror="this.style.display='none'; this.parentElement.classList.add('img-fallback');">
+      <span class="gallery-caption">Living Room</span>
+    </button>
+
+    <button class="gallery-item" data-caption="Master Bedroom">
+      <img src="images/master-bedroom.jpg" alt="Glorious Apartment master bedroom" loading="lazy" onerror="this.style.display='none'; this.parentElement.classList.add('img-fallback');">
+      <span class="gallery-caption">Master Bedroom</span>
+    </button>
+
+    <button class="gallery-item" data-caption="Second Bedroom">
+      <img src="images/second-bedroom.jpg" alt="Glorious Apartment second bedroom" loading="lazy" onerror="this.style.display='none'; this.parentElement.classList.add('img-fallback');">
+      <span class="gallery-caption">Second Bedroom</span>
+    </button>
+
+    <button class="gallery-item" data-caption="Modern Kitchen">
+      <img src="images/kitchen.jpg" alt="Glorious Apartment kitchen" loading="lazy" onerror="this.style.display='none'; this.parentElement.classList.add('img-fallback');">
+      <span class="gallery-caption">Modern Kitchen</span>
+    </button>
+
+    <button class="gallery-item" data-caption="Dining Area">
+      <img src="images/dining-area.jpg" alt="Glorious Apartment dining area" loading="lazy" onerror="this.style.display='none'; this.parentElement.classList.add('img-fallback');">
+      <span class="gallery-caption">Dining Area</span>
+    </button>
+
+    <button class="gallery-item" data-caption="Bathroom">
+      <img src="images/bathroom-1.jpg" alt="Glorious Apartment bathroom" loading="lazy" onerror="this.style.display='none'; this.parentElement.classList.add('img-fallback');">
+      <span class="gallery-caption">Bathroom</span>
+    </button>
+
+    <button class="gallery-item" data-caption="Second Bathroom">
+      <img src="images/bathroom-2.jpg" alt="Glorious Apartment second bathroom" loading="lazy" onerror="this.style.display='none'; this.parentElement.classList.add('img-fallback');">
+      <span class="gallery-caption">Second Bathroom</span>
+    </button>
+
+    <button class="gallery-item span-2" data-caption="Apartment Exterior">
+      <img src="images/exterior.jpg" alt="Glorious Apartment exterior" loading="lazy" onerror="this.style.display='none'; this.parentElement.classList.add('img-fallback');">
+      <span class="gallery-caption">Apartment Exterior</span>
+    </button>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close image">&times;</button>
+  <button class="lightbox-prev" id="lightboxPrev" aria-label="Previous image">&#8249;</button>
+  <img src="" alt="" id="lightboxImg">
+  <button class="lightbox-next" id="lightboxNext" aria-label="Next image">&#8250;</button>
+  <p class="lightbox-caption" id="lightboxCaption"></p>
+</div>
+
+<!-- ===================== PRICING ===================== -->
+<section class="pricing" id="pricing">
+  <div class="pricing-card">
+    <p class="pricing-kicker">Luxury Stay</p>
+    <div class="pricing-amount">
+      <span class="currency">₦</span>100,000
+    </div>
+    <p class="pricing-unit">per full day</p>
+
+    <ul class="pricing-includes">
+      <li>Fully furnished apartment</li>
+      <li>2 bedrooms</li>
+      <li>2 bathrooms</li>
+      <li>Free Wi‑Fi</li>
+      <li>24/7 electricity</li>
+      <li>Air conditioning</li>
+      <li>Running water</li>
+      <li>Secure environment</li>
+    </ul>
+
+    <a href="#booking" class="btn btn-gold btn-wide">Book Now</a>
+  </div>
+</section>
+
+<!-- ===================== BOOKING ===================== -->
+<section class="booking" id="booking">
+  <div class="section-head">
+    <p class="section-label">Reserve your dates</p>
+    <h2 class="section-title">Book your stay at Glorious Apartment.</h2>
+  </div>
+
+  <div class="booking-grid">
+    <form class="booking-form" id="bookingForm" novalidate>
+
+      <div class="form-row">
+        <label for="fullName">Full Name</label>
+        <input type="text" id="fullName" name="fullName" placeholder="e.g. Adaeze Okonkwo" required>
+        <span class="form-error" id="err-fullName"></span>
+      </div>
+
+      <div class="form-row form-row-half">
+        <div>
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" placeholder="080X XXX XXXX" required>
+          <span class="form-error" id="err-phone"></span>
+        </div>
+        <div>
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          <span class="form-error" id="err-email"></span>
+        </div>
+      </div>
+
+      <div class="form-row form-row-half">
+        <div>
+          <label for="checkin">Check‑in Date</label>
+          <input type="date" id="checkin" name="checkin" required>
+          <span class="form-error" id="err-checkin"></span>
+        </div>
+        <div>
+          <label for="checkout">Check‑out Date</label>
+          <input type="date" id="checkout" name="checkout" required>
+          <span class="form-error" id="err-checkout"></span>
+        </div>
+      </div>
+
+      <div class="form-row form-row-half">
+        <div>
+          <label for="guests">Number of Guests</label>
+          <input type="number" id="guests" name="guests" min="1" max="10" value="2" required>
+          <span class="form-error" id="err-guests"></span>
+        </div>
+        <div>
+          <label for="request">Special Request <em>(optional)</em></label>
+          <input type="text" id="request" name="request" placeholder="e.g. early check‑in">
+        </div>
+      </div>
+
+      <button type="submit" class="btn btn-gold btn-wide" id="submitBooking">Continue to Payment</button>
+    </form>
+
+    <aside class="booking-summary" id="bookingSummary">
+      <h3>Stay Summary</h3>
+
+      <div class="summary-row">
+        <span>Rate</span>
+        <span>₦100,000 / day</span>
+      </div>
+      <div class="summary-row">
+        <span>Nights</span>
+        <span id="summaryNights">0</span>
+      </div>
+      <div class="summary-divider"></div>
+      <div class="summary-row summary-total">
+        <span>Total</span>
+        <span id="summaryTotal">₦0</span>
+      </div>
+
+      <p class="summary-hint" id="summaryHint">Choose your check‑in and check‑out dates to see your total.</p>
+
+      <div class="summary-payment">
+        <h4>Secure Your Booking</h4>
+        <p>Pay securely online to confirm your reservation.</p>
+
+        <!--
+          PAYSTACK INTEGRATION NOTE:
+          This button is wired to a placeholder Paystack call in script.js
+          (initializePaystackPayment). To go live:
+          1. Replace PAYSTACK_PUBLIC_KEY in script.js with your real public key.
+          2. Never place your Paystack SECRET key in this file or script.js —
+             secret keys belong on a server, never in frontend code.
+          3. Verify each payment server-side using your secret key before
+             confirming the booking.
+        -->
+        <button type="button" class="btn btn-outline-dark btn-wide" id="payButton" disabled>
+          Pay with Paystack
+        </button>
+      </div>
+
+      <a class="whatsapp-fallback" id="whatsappBookingLink" href="https://wa.me/2348103373785" target="_blank" rel="noopener">
+        Or book instantly via WhatsApp →
+      </a>
+    </aside>
+  </div>
+
+  <!-- Success message -->
+  <div class="booking-success" id="bookingSuccess" role="status" aria-live="polite">
+    <div class="success-box">
+      <span class="success-icon">✓</span>
+      <h3>Booking request received</h3>
+      <p>Thank you — your request has been noted. We'll confirm availability and reach out on WhatsApp or email shortly.</p>
+      <button type="button" class="btn btn-outline-dark" id="closeSuccess">Close</button>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section class="contact" id="contact">
+  <div class="contact-info">
+    <p class="section-label">Get in touch</p>
+    <h2 class="section-title">We're easy to reach.</h2>
+    <p class="contact-lead">Questions about availability, directions or anything else — reach out any time.</p>
+
+    <ul class="contact-details">
+      <li>
+        <span class="contact-label">Phone</span>
+        <a href="tel:08103373785">0810 337 3785</a>
+      </li>
+      <li>
+        <span class="contact-label">WhatsApp</span>
+        <a href="https://wa.me/2348103373785" target="_blank" rel="noopener">0810 337 3785</a>
+      </li>
+      <li>
+        <span class="contact-label">Email</span>
+        <a href="mailto:OsungadeOluwaseyi1@gmail.com">OsungadeOluwaseyi1@gmail.com</a>
+      </li>
+      <li>
+        <span class="contact-label">Location</span>
+        <span>Temidire Street, Ogosa, Idiroko, Ipokia LGA, Ogun State</span>
+      </li>
+    </ul>
+
+    <div class="contact-actions">
+      <a href="https://wa.me/2348103373785?text=Hello%2C%20I%27d%20like%20to%20book%20Glorious%20Apartment" class="btn btn-whatsapp" target="_blank" rel="noopener">
+        Chat on WhatsApp
+      </a>
+      <a href="https://www.google.com/maps/search/?api=1&query=Temidire+Street+Ogosa+Idiroko+Ipokia+Ogun+State+Nigeria" class="btn btn-outline-dark" target="_blank" rel="noopener">
+        View on Google Maps
+      </a>
+    </div>
+  </div>
+
+  <div class="contact-map">
+    <iframe
+      title="Glorious Apartment location"
+      src="https://www.google.com/maps?q=Idiroko,+Ipokia,+Ogun+State,+Nigeria&output=embed"
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <p class="brand footer-logo">Glorious<span>Apartment</span></p>
+      <p>A private, fully furnished 2‑bedroom shortlet in Idiroko, Ogun State — comfort and security, by the day.</p>
+    </div>
+
+    <div class="footer-links">
+      <h4>Explore</h4>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#features">Amenities</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#booking">Book</a>
+    </div>
+
+    <div class="footer-contact">
+      <h4>Contact</h4>
+      <a href="tel:08103373785">0810 337 3785</a>
+      <a href="https://wa.me/2348103373785" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="mailto:OsungadeOluwaseyi1@gmail.com">OsungadeOluwaseyi1@gmail.com</a>
+      <span>Temidire Street, Ogosa, Idiroko, Ogun State</span>
+    </div>
+
+    <div class="footer-social">
+      <h4>Follow</h4>
+      <div class="social-row">
+        <!-- Placeholder social links — update hrefs when accounts are live -->
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Facebook">FB</a>
+        <a href="#" aria-label="X / Twitter">X</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; <span id="year"></span> Glorious Apartment. All rights reserved.</p>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">&uarr;</button>
+
+<script src="script.js"></script>
+</body>
+</html>
